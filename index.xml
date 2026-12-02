@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Ryan Lim</title>
+      <link>https://reboplim.com</link>
+      <description>Last 10 notes on Ryan Lim</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Tag Index</title>
+    <link>https://reboplim.com/tags/</link>
+    <guid>https://reboplim.com/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 02 Dec 2026 06:48:51 GMT</pubDate>
+  </item><item>
+    <title>Blog</title>
+    <link>https://reboplim.com/blog/</link>
+    <guid>https://reboplim.com/blog/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Wed, 02 Dec 2026 06:46:40 GMT</pubDate>
+  </item><item>
+    <title>Ryan Lim</title>
+    <link>https://reboplim.com/</link>
+    <guid>https://reboplim.com/</guid>
+    <description><![CDATA[ Aspiring physicist and a hobbyist programmer. I write about my ideas and projects on my blog. ]]></description>
+    <pubDate>Wed, 02 Dec 2026 06:46:40 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
